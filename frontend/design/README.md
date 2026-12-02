@@ -1,6 +1,6 @@
 # SetVault — Phase 1 design package
 
-This is the output of **Phase 1 — Design & visual identity** from the system spec at `docs/superpowers/specs/2026-05-08-setvault-design.md` (§9).
+This is the output of **Phase 1 — Design & visual identity** from the system spec at `docs/personal/superpowers/specs/2026-05-08-setvault-design.md` (§9).
 
 The chosen direction is **C — Underground Terminal**: phosphor-mint accents on a deep blue-black, Bricolage Grotesque + JetBrains Mono, dense modular layouts, keyboard-native interactions. Decided in conversation; alternates A/B/D were rejected.
 
@@ -87,7 +87,7 @@ The Phase 2 app screens were built using these tokens but with simplified layout
 **Phase 6 (Mockup Parity)** consumes the **screen layout** layer:
 1. Each screen in `screens/*.html` becomes the visual target for the corresponding SvelteKit route. HTML structure in those files is the production target — substituting `{#each}` blocks for repeated rows, etc.
 2. Patterns in `components.html` become Svelte components (or additions to `components.css`) with rendered classnames preserved for visual continuity.
-3. `landing.html` is ported into `site/index.html` as a plain static HTML page (no SvelteKit static-adapter — the original spec direction was relaxed because a one-page marketing site doesn't warrant a build step). Shared `tokens.css` / `fonts.css` / `base.css` / `components.css` reach the landing via a deploy-time copy step in `pages.yml`. See `docs/superpowers/specs/2026-05-28-phase-6-mockup-parity-design.md` for the full plan.
+3. `landing.html` is ported into `site/index.html` as a plain static HTML page (no SvelteKit static-adapter — the original spec direction was relaxed because a one-page marketing site doesn't warrant a build step). Shared `tokens.css` / `fonts.css` / `base.css` / `components.css` reach the landing via a deploy-time copy step in `pages.yml`. See `docs/personal/superpowers/specs/2026-05-28-phase-6-mockup-parity-design.md` for the full plan.
 
 The contract from Phase 2 — "rendered classnames stay identical for visual continuity" — still holds. Phase 6 extracts more patterns into `components.css` so the static landing can share them with the app.
 
