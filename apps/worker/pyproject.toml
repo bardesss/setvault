@@ -6,7 +6,7 @@ dependencies = [
   "setvault-core",
   "setvault-ingest-sources",
   "rq>=3.1.0",
-  "redis>=8.2.0",
+  "redis>=8.2.1",
   "rq-scheduler>=0.13",
 ]
 
